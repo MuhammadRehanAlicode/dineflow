@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react'
-import { Link, Navigate, createBrowserRouter, RouterProvider } from 'react-router-dom'
+import { Link, Navigate, createHashRouter, RouterProvider } from 'react-router-dom'
 import { CustomerLayout } from '@/layouts/CustomerLayout'
 import { AdminLayout } from '@/layouts/AdminLayout'
 import Home from '@/pages/customer/Home'
@@ -39,7 +39,7 @@ function NotFound() {
   )
 }
 
-const router = createBrowserRouter([
+const router = createHashRouter([
   { path: '/admin/login', element: <Login /> },
   {
     element: <CustomerLayout />,
